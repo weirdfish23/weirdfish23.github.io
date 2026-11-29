@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: Machine Learning Engineer &bull; Prospective M.Sc. in Computer Science (AI Option) at <a href="https://mila.quebec/" target="_blank">Mila</a> / <a href="https://diro.umontreal.ca/" target="_blank">UdeM DIRO</a>
+subtitle: Machine Learning Engineer &bull; Deep Learning Researcher &bull; Member of <a href="https://investigacion.pucp.edu.pe/grupos/ia/" target="_blank">IA-PUCP</a>
 
 profile:
   align: right
@@ -28,7 +28,7 @@ latest_posts:
   limit: 3
 ---
 
-I am a **Machine Learning Engineer** with over 7 years of industry experience across production ML systems and academic deep learning. I am currently applying for the **Master of Science in Computer Science (Artificial Intelligence Option)** at the **Université de Montréal (DIRO)** in affiliation with **Mila – Quebec Artificial Intelligence Institute**.
+I am a **Machine Learning Engineer** with over 7 years of industry experience across production ML systems and academic deep learning, with research focused on representation learning, generative modeling dynamics, and geometric regularization.
 
 ### Research Vision
 

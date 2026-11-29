@@ -99,7 +99,7 @@ cv:
         publisher: IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW 2022)
         releaseDate: 2022-06-20
         url: https://doi.org/10.1109/CVPRW56347.2022.00158
-        summary: "W-XDGAN: Enforced 1-Lipschitz continuity on latent domain critic via WGAN-GP and spectral normalization, dropping FID from 159.36 to 55.30 while preserving semantic correspondence (SD 0.01). Mentored by Prof. Pablo Fonseca (UdeM/Mila)."
+        summary: "W-XDGAN: Enforced 1-Lipschitz continuity on latent domain critic via WGAN-GP and spectral normalization, dropping FID from 159.36 to 55.30 while preserving semantic correspondence (SD 0.01). Mentored by Prof. Pablo Fonseca (PUCP / Imperial College London)."
 
       - title: "Investigating Generative Neural-Network Models for Building Pest Insect Detectors in Sticky Trap Images for the Peruvian Horticulture"
         authors:

@@ -13,7 +13,7 @@ github: https://github.com/IAmigos/avatar-image-generator
 
 Unsupervised cross-domain translation between natural human portraits (VGG-Face) and stylized cartoon avatars (CartoonSet) presents significant challenges due to discriminator saturation and latent drift in dual-encoder shared latent bottlenecks. Standard XGAN relies on a Binary Cross-Entropy domain classifier with gradient reversal; however, vanishing gradients in the classifier lead to unstable training dynamics and mode collapse.
 
-Mentored by **Prof. Pablo Fonseca** (visiting researcher at UdeM / Mila under Yoshua Bengio), our team developed **W-XDGAN** to enforce well-behaved loss landscapes and rigorous mathematical constraints.
+Mentored by **Prof. Pablo Fonseca** (PUCP / Imperial College London), our team developed **W-XDGAN** to enforce well-behaved loss landscapes and rigorous mathematical constraints.
 
 ### Key Architectural Innovations
 

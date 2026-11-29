@@ -26,4 +26,4 @@ As a Senior Machine Learning Engineer at **LATAM Airlines / Option** (and previo
 
 ### Research Connection
 
-In production, ambitious models fail when experimental workflows lack reproducibility and systems-level discipline. Operating large-scale production architectures provides the engineering maturity, Linux fluency, and debugging stamina required to execute large-scale distributed training on **Mila's GPU clusters**.
+In production, ambitious models fail when experimental workflows lack reproducibility and systems-level discipline. Operating large-scale production architectures provides the engineering maturity, Linux fluency, and debugging stamina required to execute large-scale distributed training on high-performance compute clusters.
