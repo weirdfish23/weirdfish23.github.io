@@ -3,8 +3,8 @@
 # for more information, please refer to the documentation of jekyll-socials plugin: https://github.com/george-gca/jekyll-socials
 cv_pdf: /assets/pdf/cv_joel_cabrera.pdf # path to your CV PDF file
 email: jjcabrerarios@gmail.com # primary email address
-github_user: weirdfish23 # GitHub profile username
+github_username: weirdfish23 # GitHub profile username (must be github_username for jekyll-socials)
 linkedin_username: joel-cabrera-rios # LinkedIn profile handle
 # scholar_userid: # add your Google Scholar ID here when available
 # orcid_id: # add your ORCID ID here if available
-rss_icon: false # comment or set to true to display the RSS icon
+# rss_icon: true # comment this line to hide the RSS icon
