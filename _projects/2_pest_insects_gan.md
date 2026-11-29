@@ -18,6 +18,7 @@ Supervised by **Dr. Edwin Villanueva** at **IA-PUCP**, this project formed my un
 ### Latent Manifold & Divergence Analysis
 
 To characterize the generative dynamics and coverage of each architecture:
+
 - Mapped **3,500 latent vectors** per model onto 2D projections using t-Distributed Stochastic Neighbor Embedding (t-SNE).
 - Quantitatively evaluated mode collapse using **Universal Divergence (UD)** calculated via $k$-nearest neighbor density estimation:
   - **Conditional DCGAN:** Exhibited severe mode collapse ($UD = 7.01$), concentrating density on limited stereotypical features.
@@ -27,7 +28,8 @@ To characterize the generative dynamics and coverage of each architecture:
 ### Downstream Object Detection Performance
 
 Synthetic samples generated from the learned manifolds were blended into composite field images to train **YOLOv5m** detectors:
-- Delivered up to a **+14.6% AUC improvement** for severe minority classes (such as *Liriomyza huidobrensis*).
+
+- Delivered up to a **+14.6% AUC improvement** for severe minority classes (such as _Liriomyza huidobrensis_).
 - Characterized the theoretical representational limits of synthetic manifold augmentation: generative synthesis boosts classification boundaries only when baseline diversity provides sufficient anchor geometry.
 
 [View Code on GitHub](https://github.com/weirdfish23/pest-insects-GAN){: .btn .btn-sm .z-depth-0}

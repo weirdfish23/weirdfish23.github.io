@@ -35,12 +35,13 @@ I am a **Machine Learning Engineer** with over 7 years of industry experience ac
 My primary research driver is investigating the **foundational mechanics of the learning process itself**: how neural network architectures, loss landscape geometry, and optimization dynamics govern the emergence, structure, and manipulation of latent representations.
 
 Rather than relying on high-level behavioral analogies or brute-force empirical scaling, my curiosity centers on foundational questions:
+
 - **Latent Manifold Self-Organization:** How do internal representations self-organize and preserve semantic continuity within high-dimensional latent spaces?
 - **Optimization & Geometric Regularization:** What structural constraints, gradient penalties, and Lipschitz bounds prevent representational collapse and mode dropping?
 - **Generative World Models:** How can deep architectures learn internal generative simulations of dynamic environments to support robust sequential decision making, planning under uncertainty, and long-horizon control?
 
 ### Background
 
-I hold a Bachelor of Science in Computer Science and Engineering from the **Pontificia Universidad Católica del Perú (PUCP)**, where I also completed postgraduate-level coursework in *Advanced Computer Vision & Generative Deep Learning* (ranked 1st in cohort) and *Web Mining*. As an active research member of **IA-PUCP**, my work on conditional generative architectures (WGAN-GP, C-VAE, and XGAN) has been presented at **NeurIPS 2021** and **CVPR 2022** workshops, and published in **Springer CCIS**.
+I hold a Bachelor of Science in Computer Science and Engineering from the **Pontificia Universidad Católica del Perú (PUCP)**, where I also completed postgraduate-level coursework in _Advanced Computer Vision & Generative Deep Learning_ (ranked 1st in cohort) and _Web Mining_. As an active research member of **IA-PUCP**, my work on conditional generative architectures (WGAN-GP, C-VAE, and XGAN) has been presented at **NeurIPS 2021** and **CVPR 2022** workshops, and published in **Springer CCIS**.
 
 Complementing my academic investigations, over 7 years of engineering experience across companies like **LATAM Airlines**, **Wonolo**, **Aura Intelligence**, and **Quantum Talent** provides me with the software engineering discipline, Linux systems fluency, and execution stamina needed to construct automated, reproducible experimental pipelines on high-performance GPU clusters from day one.
