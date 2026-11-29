@@ -1,189 +1,155 @@
 cv:
-  name: Albert Einstein
-  label: Scientist
-  email: einstein@example.com
-  location: Princeton, NJ
+  name: Joel Jossue Cabrera Rios
+  label: Machine Learning Engineer & Deep Learning Researcher
+  email: jjcabrerarios@gmail.com
+  location: Lima, Peru
   image: ""
-  summary: A German-born theoretical physicist, widely ranked among the greatest and most influential scientists of all time
+  summary: Machine Learning Engineer with 7+ years of experience across production ML systems and academic deep learning. Member of IA-PUCP. Primary research investigates representation learning, generative modeling (GANs, VAEs, Diffusion), and optimization dynamics.
 
   social_networks:
-    - network: X
-      username: AlbertEinstein
     - network: GitHub
-      username: example
+      username: weirdfish23
     - network: LinkedIn
-      username: example
+      username: joel-cabrera-rios
 
   address:
-    street: 2712 Broadway St
-    city: San Francisco
-    region: California
-    postalCode: CA 94115
-    countryCode: US
+    city: Lima
+    countryCode: PE
 
   sections:
     Education:
-      - institution: University of Zurich
-        location: Zurich, Switzerland
-        url: https://www.uzh.ch/
-        area: Physics
-        studyType: PhD
-        start_date: 1900
-        end_date: 1905
-        score: ""
-        courses: "Theory of Relativity"
+      - institution: Pontificia Universidad Católica del Perú (PUCP)
+        location: Lima, Peru
+        url: https://www.pucp.edu.pe/
+        area: Computer Science and Engineering
+        studyType: Bachelor of Science (Bachiller en Ingeniería Informática)
+        start_date: 2016
+        end_date: 2021
         highlights:
-          - Description 1.
-          - Description 2.
-
-      - institution: Eidgenössische Technische Hochschule
-        location: Zurich, Switzerland
-        area: Physics
-        studyType: Federal teaching diploma
-        start_date: 1896
-        end_date: 1900
-        highlights:
-          - Description 1.
-          - Description 2.
+          - "Graduate Coursework (Escuela de Posgrado): Advanced Computer Vision & Generative Deep Learning (Ranked 1st in cohort; taught by Prof. Pablo Fonseca), Web Mining, Machine Learning."
+          - "Foundational Mathematics: Multivariable, Integral, Differential, and Applied Calculus, Linear Algebra, Discrete Mathematics, Probability & Statistics, Numerical Methods."
+          - "Computer Science Core: Data Structures & Methodical Programming, Algorithm Design & Analysis, Operating Systems, Computer Architecture, Advanced Programming."
+          - "Undergraduate Thesis: Generative Deep Neural Network Models for Pest Insect Detection (Advisor: Dr. Edwin Villanueva) — yielded publications at NeurIPS 2021 workshop and Springer CCIS."
 
     Experience:
-      - company: Institute for Advanced Study, Princeton University
-        position: Professor of Theoretical Physics
-        location: Princeton University, NJ
-        start_date: 1933
-        end_date: 1955
-        summary: Teaching at Palmer Physical Laboratory (now 302 Frist Campus Center). While not a professor at Princeton, I associated with the physics professors and continued to give lectures on campus.
+      - company: LATAM Airlines / Option
+        position: Machine Learning Engineer
+        location: Santiago, Chile (Remote)
+        start_date: 2025-02
+        end_date: Present
+        summary: Architecting and deploying production ML systems and LLM agentic architectures.
         highlights:
-          - Relativity
-          - Description 2.
+          - "Architect and deploy production machine learning pipelines and automated experiment tracking suites utilizing Google Cloud Vertex AI."
+          - "Design custom enterprise Retrieval-Augmented Generation (RAG) systems with semantic chunking, multi-stage reranking pipelines, and vector database indexing (PGVector)."
+          - "Develop autonomous conversational AI agents, ReAct reasoning architectures, and generative SQL solutions orchestrated with LangGraph and LangChain."
 
-      - company: California Institute of Technology
-        position: Visiting Professor
-        location: Pasadena, California, US
-        start_date: 1933
-        end_date: 1933
+      - company: Aura Intelligence
+        position: Machine Learning Engineer
+        location: San Francisco, CA, USA (Remote)
+        start_date: 2024-08
+        end_date: 2024-12
+        summary: Distributed ETL pipelines and dense LLM entity resolution models.
         highlights:
-          - Description 1.
-          - Description 2.
+          - "Designed and automated scalable distributed ETL feature pipelines using Apache Airflow and DBT across multi-source vendor datasets."
+          - "Built Named Entity Recognition (NER) and entity resolution models leveraging dense LLM vector representations and semantic embeddings, significantly improving cross-vendor record linkage accuracy."
 
-      - company: Kaiser Wilhelm Institute for Physics
-        position: Director
-        location: Berlin, Germany
-        start_date: 1917
-        end_date: 1933
-
-      - company: Karl-Ferdinand University
-        position: Professor of Theoretical Physics
-        location: Prague, Czechoslovakia
-        start_date: 1911
-        end_date: 1917
-
-      - company: University of Zurich
-        position: Associate Professor of Theoretical Physics
-        location: Zurich, Switzerland
-        start_date: 1909
-        end_date: 1911
-
-    Volunteer:
-      - company: People's Climate March
-        position: Lead Organizer
-        location: Zurich, Switzerland
-        start_date: 2014-04-01
-        end_date: 2015-07-01
-        summary: Lead organizer for the New York City branch of the People's Climate March, the largest climate march in history.
+      - company: OKA
+        position: Data & Machine Learning Engineer
+        location: Lima, Peru
+        start_date: 2024-05
+        end_date: 2024-07
+        summary: Real-time fraud detection and risk scoring microservices on AWS.
         highlights:
-          - "Awarded 'Climate Hero' award by Greenpeace for my efforts organizing the march."
-          - "Men of the year 2014 by Time magazine"
+          - "Designed an end-to-end computer vision fraud detection pipeline for identity documents using YOLOv8, PyTorch, and OpenCV."
+          - "Implemented real-time online credit risk scoring microservices with AWS Lambda, Amazon API Gateway, and DynamoDB for low-latency inference."
+          - "Built multi-account AWS Data Lake (Lake Formation, Glue PySpark, Athena) with automated infrastructure as code via AWS CDK."
 
-    Awards:
-      - title: Nobel Prize in Physics
-        authors:
-          - "Royal Swedish Academy of Sciences"
-        date: 1921-11-01
-        awarder: Royal Swedish Academy of Sciences
-        url: https://www.nobelprize.org/prizes/physics/1921/einstein/biographical/
-        summary: The Nobel Prizes are five separate prizes that, according to Alfred Nobel's will of 1895, are awarded to 'those who, during the preceding year, have conferred the greatest benefit to humankind.'
+      - company: Wonolo
+        position: Machine Learning Engineer
+        location: San Francisco, CA, USA (Remote)
+        start_date: 2022-05
+        end_date: 2023-11
+        summary: Real-time inference serving, continuous data drift telemetry, and tabular ML.
+        highlights:
+          - "Developed high-throughput REST APIs using FastAPI and BentoML for low-latency, real-time machine learning inference serving."
+          - "Automated distributed data ingestion, feature extraction, and continuous model/data drift detection using Airflow, Snowflake, AWS S3, and EvidentlyAI."
+          - "Deployed gradient-boosted classification models (XGBoost) on Snowflake Snowpark; designed LLM pipelines for job requirement parsing."
 
-      - title: Max Planck Medal
-        authors:
-          - "German Physical Society"
-        date: 2029
-        awarder: German Physical Society
-        summary: Awarded for outstanding scientific achievement
+      - company: Quantum Talent
+        position: Software Engineer → Data Scientist
+        location: Lima, Peru
+        start_date: 2019-12
+        end_date: 2022-05
+        summary: Progressed from distributed backend services to predictive ML systems.
+        highlights:
+          - "Promoted from Software Engineer to Data Scientist following technical evaluations in probability, statistics, and machine learning."
+          - "Trained predictive machine learning models to assess candidate attrition and job-fit potential using Python, Scikit-Learn, and Pandas."
+          - "Automated streaming and batch data processing pipelines on AWS using Kinesis, EventBridge, AWS Glue, and Athena."
+          - "Developed scalable microservices in Python and Node.js with automated test suites (Jest/PyTest) and Docker containerization."
 
     Publications:
-      - title: Zur Elektrodynamik bewegter Körper
+      - title: "Unpaired Faces to Cartoons: Improving XGAN"
         authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1905-06-30
-        url: https://en.wikisource.org/wiki/Translation:On_the_Electrodynamics_of_Moving_Bodies
-        summary: It concerned an interpretation of the Michelson–Morley experiment and the properties of light and time. Special relativity incorporates the principle that the speed of light is the same for all inertial observers regardless of the state of motion of the source.
+          - "Stev H. Ramos*"
+          - "Joel Cabrera*"
+          - "Daniel Ibáñez"
+          - "Alejandro B. Jiménez-Panta"
+          - "César Beltrán-Castañón"
+          - "Edwin Villanueva"
+        publisher: IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops (CVPRW 2022)
+        releaseDate: 2022-06-20
+        url: https://doi.org/10.1109/CVPRW56347.2022.00158
+        summary: "W-XDGAN: Enforced 1-Lipschitz continuity on latent domain critic via WGAN-GP and spectral normalization, dropping FID from 159.36 to 55.30 while preserving semantic correspondence (SD 0.01). Mentored by Prof. Pablo Fonseca (UdeM/Mila)."
 
-      - title: Über einen die Erzeugung und Verwandlung des Lichtes betreffenden heuristischen Gesichtspunkt
+      - title: "Investigating Generative Neural-Network Models for Building Pest Insect Detectors in Sticky Trap Images for the Peruvian Horticulture"
         authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1905-03-18
-        url: https://de.wikisource.org/wiki/Über_einen_die_Erzeugung_und_Verwandlung_des_Lichtes_betreffenden_heuristischen_Gesichtspunkt
-        summary: In the second paper, he applied the quantum theory to light to explain the photoelectric effect. In particular, he used the idea of light quanta (photons) to explain experimental results, but stressed the importance of the experimental results. The importance of his work on the photoelectric effect earned him the Nobel Prize in Physics in 1921.
-
-      - title: Die Grundlage der allgemeinen Relativitätstheorie
-        authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1916-03-20
-        url: https://de.wikisource.org/wiki/Die_Grundlage_der_allgemeinen_Relativitätstheorie
-        summary: The publication of the theory of general relativity made him internationally famous. He was professor of physics at the universities of Zurich (1909–1911) and Prague (1911–1912), before he returned to ETH Zurich (1912–1914).
+          - "Joel Cabrera"
+          - "Edwin Villanueva"
+        publisher: Springer CCIS Vol. 1547 & LatinX in AI at NeurIPS 2021
+        releaseDate: 2021-12-07
+        url: https://doi.org/10.1007/978-3-031-04447-2_24
+        summary: "Comparative empirical study across C-DCGAN, C-WGAN-GP, and C-VAE. Universal Divergence (UD) latent mapping benchmarking mode collapse, boosting YOLOv5m detector AUC by up to 14.6% on minority classes."
 
     Skills:
-      - name: Physics
-        level: Master
-        icon: fa-solid fa-hashtag
-        keywords: "Quantum Mechanics, Quantum Computing, Quantum Information, Quantum Cryptography, Quantum Communication, Quantum Teleportation"
+      - name: Deep Learning & Generative Frameworks
+        level: Advanced
+        icon: fa-solid fa-brain
+        keywords: "PyTorch, TensorFlow, Hugging Face Transformers, OpenCV, Weights & Biases, YOLO, GANs (WGAN-GP, DCGAN, XGAN), VAEs (C-VAE), Diffusion Models"
+
+      - name: Theory & Latent Space Evaluation
+        level: Advanced
+        icon: fa-solid fa-chart-line
+        keywords: "Latent Manifold Mapping (t-SNE, UMAP), Universal Divergence (UD), FID, Inception Score, Spectral Normalization, Lipschitz Continuity, Optimization Dynamics"
+
+      - name: MLOps, Cloud & Distributed Systems
+        level: Senior
+        icon: fa-solid fa-server
+        keywords: "Google Cloud (Vertex AI), AWS (S3, Lambda, Glue, Athena, CDK), Docker, Snowflake, Apache Airflow, DBT, FastAPI, BentoML, EvidentlyAI, Linux, Git"
+
+      - name: Programming Languages
+        level: Proficient
+        icon: fa-solid fa-code
+        keywords: "Python (NumPy, SciPy, Pandas), C/C++, SQL, Bash, JavaScript"
 
     Languages:
-      - name: German
+      - name: English
+        summary: "Full Professional Proficiency (C1 — Cambridge FCE)"
+
+      - name: Spanish
         summary: "Native speaker"
 
-      - name: English
-        summary: "Fluent"
+    Honors & Affiliations:
+      - title: Graduate Academic Excellence
+        institution: PUCP Escuela de Posgrado
+        date: 2021
+        summary: "Ranked 1st in Advanced Computer Vision & Generative Deep Learning (taught by Prof. Pablo Fonseca)."
 
-    Interests:
-      - name: Physics
-        icon: fa-solid fa-tag
-        keywords: "Quantum Mechanics, Quantum Computing, Quantum Information, Quantum Cryptography, Quantum Communication, Quantum Teleportation"
+      - title: Research Member
+        institution: Artificial Intelligence Research Group at PUCP (IA-PUCP)
+        date: 2020 -- Present
+        summary: "Active research member in deep learning and computer vision."
 
-    Certificates:
-      - name: Machine Learning
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-location-dot
-
-      - name: Quantum Computing
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-tag
-
-      - name: Quantum Information
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-envelope
-
-    Projects:
-      - name: Quantum Computing
-        summary: Quantum computing is the use of quantum-mechanical phenomena such as superposition and entanglement to perform computation. Computers that perform quantum computations are known as quantum computers.
-        highlights:
-          - Quantum Teleportation
-          - Quantum Cryptography
-        start_date: 2018-01-01
-        end_date: 2018-01-01
-
-    References:
-      - name: Professor John Doe
-        icon: fa-solid fa-laptop
-        reference: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam condimentum, diam quis convallis euismod, arcu mi ullamcorper lorem, a vestibulum nunc magna at sem. Sed in risus ac felis varius blandit.
-
-      - name: Professor Jane Smith
-        icon: fa-solid fa-thumbtack
-        reference: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam condimentum, diam quis convallis euismod, arcu mi ullamcorper lorem, a vestibulum nunc magna at sem. Sed in risus ac felis varius blandit.
+      - title: Workshop Presenter & Member
+        institution: LatinX in AI (LXAI)
+        date: 2021 -- Present
+        summary: "Presented peer-reviewed research at NeurIPS 2021 and CVPR 2022 research workshops."

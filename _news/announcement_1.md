@@ -1,8 +1,8 @@
 ---
 layout: post
-date: 2015-10-22 15:59:00-0400
+date: 2024-11-20 12:00:00-0500
 inline: true
 related_posts: false
 ---
 
-A simple inline announcement.
+Submitted research supervision dossier to **Mila (Quebec Artificial Intelligence Institute)** and **Université de Montréal (DIRO)** for the M.Sc. in Computer Science (AI Research Option) for the upcoming academic cycle.
